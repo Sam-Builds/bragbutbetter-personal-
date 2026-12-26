@@ -17,6 +17,9 @@ One square image, news-page style: picture, fade, logo, headline, one line, link
 | `--subtitle` | One line under the headline | Write it |
 | `--image` | Picture for the top | See "The picture" |
 | `--logo` | Logo file | The project's logo; if none, the product name as text |
+| `--bgm` | Also make a video of the post with this music file | Image only. If asked for music without a file, use `brag-post.bgm.mp3` in the project root; if there is none, ask which track |
+| `--bgm-length` | Seconds of video | 10 |
+| `--bgm-start` | Where in the track to begin, in seconds | 0 |
 
 Anything said in plain language counts the same as a flag. A new theme description replaces the saved one; offer to save it to `brag-post.theme.md`.
 
@@ -45,4 +48,12 @@ Do not download photos the user has no right to use.
 5. Open `post.png` and check it: nothing clipped, subtitle on one line, text readable over the fade, the picture's subject not hidden. Fix and render again.
 6. Write `caption.txt`: two short sentences and the URL.
 
-Report the two file paths. Links in an Instagram caption or image are not clickable, so mention that the link also belongs in the bio if the post is for Instagram.
+## Music (only with `--bgm`)
+
+Instagram does not allow your own audio on an image post, so make a video that holds the image still while the music plays. After the PNG passes the check:
+
+`node <skill-dir>/scripts/add-music.mjs <folder>/post.png <music> <folder>/post.mp4 <length> <start>`
+
+Use only music the user has the right to post. Tell them to upload `post.mp4` as a reel or video post; the grid may crop its cover.
+
+Report the file paths. Links in an Instagram caption or image are not clickable, so mention that the link also belongs in the bio if the post is for Instagram.

@@ -42,6 +42,7 @@ Makes a minimal square image post: picture fading into logo, title, one line and
 
 ```
 /brag-post --theme "dark, editorial, yellow accent" --url yoursite.com/register
+/brag-post --bgm music.mp3   # also a 10-second video with that music
 ```
 
 ## Install /brag
