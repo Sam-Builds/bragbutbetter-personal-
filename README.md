@@ -36,6 +36,14 @@ npx skills add https://github.com/latent-spaces/brag --skill brag-slim
 
 Already have the Claude Code `/brag` plugin? `/brag-slim` is included from version 0.4.0. Run `claude plugin update brag` to get it.
 
+## /brag-post (this fork)
+
+Makes a minimal square image post: picture fading into logo, title, one line and a sign-up URL.
+
+```
+/brag-post --theme "dark, editorial, yellow accent" --url yoursite.com/register
+```
+
 ## Install /brag
 
 **Codex:**
